@@ -15,12 +15,14 @@ body {
 
 nav {
   display: flex;
+  justify-content: center;
+  align-items: center;
   gap: 20px;
   padding: 20px;
   background-color: black;
   color: white;
-  align-items: center;
 }
+
 
 nav a {
   color: white;
