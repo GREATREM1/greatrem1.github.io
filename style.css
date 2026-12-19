@@ -2,10 +2,12 @@ header {
   background-color: black;
   color: white;
   margin: 2rem
+  min-height: 100px;
 }
 
 footer {
   background-color: black;
   color: white;
   margin: 2rem
+  min-height: 100px;
 }
