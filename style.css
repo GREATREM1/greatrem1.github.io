@@ -3,6 +3,9 @@
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   font-family: system-ui, sans-serif;
   line-height: 1.6;
   color: #222;
@@ -14,11 +17,32 @@ nav {
   display: flex;
   gap: 20px;
   padding: 20px;
-  background-color: #ffffff;
+  background-color: black;
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
 }
 
 main {
+  flex: 1;
+  width: 100%;
   max-width: 750px;
   margin: 40px auto;
   padding: 0 20px;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: black;
+  color: white;
 }
