@@ -1,2 +1,0 @@
-# Henry-stickman-collection
-Yes :)
